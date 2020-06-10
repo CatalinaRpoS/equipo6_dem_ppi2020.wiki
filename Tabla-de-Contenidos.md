@@ -1,4 +1,4 @@
-# Tabla de contenidos
+# Tabla de Contenidos
 
 
 * Diagrama de espina de pescado.	
