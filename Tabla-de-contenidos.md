@@ -1,3 +1,5 @@
+# Tabla de contenidos
+
 
 * Diagrama de espina de pescado.	
 * Declaración de la situación.
