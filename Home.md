@@ -1,26 +1,24 @@
-# Alto Voltaje
-
-## Equipo #6 - Integrantes
+# Equipo #6 - Integrantes
 
 * Jacobo Garcés Oquendo                        
 * Jhurany Marín Tobón
 * Steban Agudelo Restrepo
 * Catalina Restrepo Salgado
 
-## Fecha
+# Fecha
 
 Junio del 2020
 
-## Institutos Académico y de Media Técnica
+# Institutos Académico y de Media Técnica
 
 * Institución Educativa Diego Echavarría Misas
 * Politécnico Colombiano Jaime Isaza Cadavid
 
-## Grupo
+# Grupo
 
 11º5 
 
-## Módulos
+# Módulos
 
 * Proyecto PPI
 * Interpretación de Requerimientos
