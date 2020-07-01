@@ -4,6 +4,7 @@
 * Jhurany Marín Tobón
 * Steban Agudelo Restrepo
 * Catalina Restrepo Salgado
+* Michael Andrés Muñoz Oino
 
 # Fecha
 
