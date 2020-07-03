@@ -1,2 +1,4 @@
 # Especificación de los casos de uso
-# Caso uno
+## Caso uno
+![Caso_1](https://github.com/CatalinaRpoS/equipo6_dem_ppi2020/blob/master/Caso_de_uso1.jpeg)
+## Caso dos
