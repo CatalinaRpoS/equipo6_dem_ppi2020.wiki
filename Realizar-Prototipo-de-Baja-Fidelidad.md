@@ -1,0 +1,2 @@
+# Prototipo de Baja Fidelidad
+En el siguiente enlace se puede ejecutar el prototipo de baja fidelidad: [Alto Voltaje - Prototipo de Baja Fidelidad](https://marvelapp.com/prototype/675e7ch/screen/71079352)
