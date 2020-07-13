@@ -6,10 +6,6 @@
 * Catalina Restrepo Salgado
 * Michael Andrés Muñoz Oino
 
-# Fecha
-
-Junio del 2020
-
 # Institutos Académico y de Media Técnica
 
 * Institución Educativa Diego Echavarría Misas
