@@ -20,3 +20,5 @@
 * Proyecto PPI
 * Interpretación de Requerimientos
 * Construcción de Elementos de Software Web
+* Bases de Datos
+* Construcción de Elementos de Software
