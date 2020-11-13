@@ -22,3 +22,4 @@
 * Construcción de Elementos de Software Web
 * Bases de Datos
 * Construcción de Elementos de Software
+* Taller de Programación
